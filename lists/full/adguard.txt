@@ -1,6 +1,6 @@
 ! Book of BS - full (AdGuard syntax)
 ! every enabled domain in every Book of BS volume
-! 1087123 entries. Domains only; no names or keywords.
+! 1087122 entries. Domains only; no names or keywords.
 ! Source: https://github.com/rbdz29-coder/book-of-bs-dns
 ||0----q.tumblr.com^
 ||0--liamariejohnson--0.nedrobin.net^
@@ -1086687,7 +1086687,6 @@
 ||zyzzland.com^
 ||zyzzyz.blogspot.com^
 ||zz--gfd-i-oiqnfg16f-xzcsd7aq---zzz.blogspot.com^
-||zz-bookofbs-test-entry.example.com^
 ||zz-kx.com^
 ||zz-machina.com^
 ||zz-nkyy.com^

@@ -1,6 +1,6 @@
 # Book of BS - ai-swap (hosts format)
 # AI body-edit, face-swap, head-swap and nudify sites plus performer-database sites
-# 217 entries. Domains only; no names or keywords.
+# 216 entries. Domains only; no names or keywords.
 # Source: https://github.com/rbdz29-coder/book-of-bs-dns
 0.0.0.0 a2e.ai
 0.0.0.0 ai-face-swap.com
@@ -218,4 +218,3 @@
 0.0.0.0 www.zmo.ai
 0.0.0.0 xnude.ai
 0.0.0.0 zmo.ai
-0.0.0.0 zz-bookofbs-test-entry.example.com

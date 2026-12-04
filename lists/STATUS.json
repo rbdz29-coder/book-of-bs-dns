@@ -2,24 +2,23 @@
   "workbooks": [
     "Book of BS 2026-Q4 AI body and swap sites.xlsx",
     "Book of BS 2026-Q4 Boobpedia and Babepedia names.xlsx",
-    "Book of BS 2026-Q4 ZZ-TEST.xlsx",
     "Book of BS 2026-Q4.xlsx",
     "Book of BS.xlsx"
   ],
   "counts": {
     "ai-swap": {
-      "domains": 217,
-      "adguard_rules": 108
+      "domains": 216,
+      "adguard_rules": 107
     },
     "core": {
-      "domains": 80048,
-      "adguard_rules": 50785
+      "domains": 80047,
+      "adguard_rules": 50784
     },
     "full": {
-      "domains": 1136716,
-      "adguard_rules": 1087123
+      "domains": 1136715,
+      "adguard_rules": 1087122
     }
   },
-  "names_in_book_not_published": 145745,
+  "names_in_book_not_published": 145744,
   "keywords_not_published": 50
 }
