@@ -1,6 +1,6 @@
 ! Book of BS - core (AdGuard syntax)
 ! adult sites used for the hosts-file block (bulk feeds excluded)
-! 50784 entries. Domains only; no names or keywords.
+! 50785 entries. Domains only; no names or keywords.
 ! Source: https://github.com/rbdz29-coder/book-of-bs-dns
 ||0.oldgyhogola.com^
 ||0.xd-cdn.com^
@@ -50773,6 +50773,7 @@
 ||zxfinder.com^
 ||zxxxa.com^
 ||zybrdr.com^
+||zz-bookofbs-test-entry.example.com^
 ||zzbabes.com^
 ||zzcartoon.com^
 ||zzgays.com^

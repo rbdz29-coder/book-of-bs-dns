@@ -1,6 +1,6 @@
 ! Book of BS - ai-swap (AdGuard syntax)
 ! AI body-edit, face-swap, head-swap and nudify sites plus performer-database sites
-! 107 entries. Domains only; no names or keywords.
+! 108 entries. Domains only; no names or keywords.
 ! Source: https://github.com/rbdz29-coder/book-of-bs-dns
 ||a2e.ai^
 ||ai-face-swap.com^
@@ -109,3 +109,4 @@
 ||vidwud.com^
 ||xnude.ai^
 ||zmo.ai^
+||zz-bookofbs-test-entry.example.com^

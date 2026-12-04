@@ -1,6 +1,6 @@
 # Book of BS - core (plain domains)
 # adult sites used for the hosts-file block (bulk feeds excluded)
-# 80047 entries. Domains only; no names or keywords.
+# 80048 entries. Domains only; no names or keywords.
 # Source: https://github.com/rbdz29-coder/book-of-bs-dns
 0.oldgyhogola.com
 0.xd-cdn.com
@@ -80035,6 +80035,7 @@ zxfinder.com
 zxxxa.com
 zybrdr.com
 zygal-us.tlsext.com
+zz-bookofbs-test-entry.example.com
 zz.100pezd.cc
 zzbabes.com
 zzcartoon.com

@@ -1,6 +1,6 @@
 # Book of BS - full (plain domains)
 # every enabled domain in every Book of BS volume
-# 1136715 entries. Domains only; no names or keywords.
+# 1136716 entries. Domains only; no names or keywords.
 # Source: https://github.com/rbdz29-coder/book-of-bs-dns
 0----q.tumblr.com
 0--liamariejohnson--0.nedrobin.net
@@ -1136263,6 +1136263,7 @@ zyzzyz.blogspot.com
 zz--gfd-i-oiqnfg16f-xzcsd7aq---zzz.blogspot.com
 zz-anal.beeplog.de
 zz-baise.beeplog.de
+zz-bookofbs-test-entry.example.com
 zz-brebis.startplezier.nl
 zz-fellation.beeplog.de
 zz-kx.com
