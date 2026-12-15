@@ -1,6 +1,6 @@
 ! Book of BS - core (AdGuard syntax)
 ! adult sites used for the hosts-file block (bulk feeds excluded)
-! 50784 entries. Domains only; no names or keywords.
+! 50819 entries. Domains only; no names or keywords.
 ! Source: https://github.com/rbdz29-coder/book-of-bs-dns
 ||0.oldgyhogola.com^
 ||0.xd-cdn.com^
@@ -7978,6 +7978,7 @@
 ||coolvintageporn.com^
 ||coomeet.me^
 ||coomer.party^
+||coomer.st^
 ||coomer.su^
 ||coool.porn^
 ||copro.pw^
@@ -26124,11 +26125,13 @@
 ||odkazy.seznam.cz^
 ||odlichnaporno.com^
 ||of2leaks.co^
+||ofcdn.com^
 ||offerhost.ru^
 ||officesex101.com^
 ||officesexjp.com^
 ||officialcenter.xyz^
 ||offporn.com^
+||ofleaks.com^
 ||ofleakshub.com^
 ||ofleakss.com^
 ||ofporno.ru^
@@ -26514,8 +26517,35 @@
 ||onlyfams.vip^
 ||onlyfan.click^
 ||onlyfanc.online^
+||onlyfans-app.com^
+||onlyfans-leaks.com^
+||onlyfans.app^
+||onlyfans.biz^
+||onlyfans.cc^
+||onlyfans.club^
+||onlyfans.co^
 ||onlyfans.com^
+||onlyfans.de^
+||onlyfans.fr^
+||onlyfans.fun^
+||onlyfans.info^
+||onlyfans.io^
+||onlyfans.link^
+||onlyfans.me^
+||onlyfans.net^
+||onlyfans.nl^
+||onlyfans.org^
+||onlyfans.pro^
+||onlyfans.shop^
+||onlyfans.tv^
+||onlyfans.uk^
+||onlyfans.us^
+||onlyfans.xxx^
+||onlyfansapi.com^
+||onlyfansapp.com^
+||onlyfanscdn.com^
 ||onlyfansfinders.com^
+||onlyfansleaked.com^
 ||onlyfansleaks.com^
 ||onlyfansleaks.fun^
 ||onlyfansmap.com^
@@ -26572,6 +26602,7 @@
 ||onlyindo.com^
 ||onlyjavhd.com^
 ||onlyjerk.net^
+||onlyleaks.com^
 ||onlyleaks.fun^
 ||onlylesbiansporn.com^
 ||onlylesbiantube.com^
@@ -36230,7 +36261,9 @@
 ||simontokx.quest^
 ||simpak.ru^
 ||simpcity-su.com^
+||simpcity.cr^
 ||simpcity.fans^
+||simpcity.is^
 ||simpcity.love^
 ||simpcity.su^
 ||simplenu.com^
@@ -37698,6 +37731,8 @@
 ||taxindecente.com^
 ||taylorswiftipsum.com^
 ||tazzgay.com^
+||tb-addtest-1370638331.example.net^
+||tb-addtest-879285364.example.net^
 ||tbassflick.com^
 ||tbcar.info^
 ||tbib.org^

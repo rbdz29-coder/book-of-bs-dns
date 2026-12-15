@@ -1,6 +1,6 @@
 ! Book of BS - full (AdGuard syntax)
 ! every enabled domain in every Book of BS volume
-! 1087122 entries. Domains only; no names or keywords.
+! 1087153 entries. Domains only; no names or keywords.
 ! Source: https://github.com/rbdz29-coder/book-of-bs-dns
 ||0----q.tumblr.com^
 ||0--liamariejohnson--0.nedrobin.net^
@@ -665016,6 +665016,7 @@
 ||ofboysandmen1.tumblr.com^
 ||ofbustlesandmasks.tumblr.com^
 ||ofc-migrate5.com^
+||ofcdn.com^
 ||ofchicks.com^
 ||ofchina.org^
 ||ofchxxx-propiskapereezdpropiskapereezdpr-propiskapereezd.click^
@@ -665370,6 +665371,7 @@
 ||ofl194.sbs^
 ||ofl987.com^
 ||oflburb.bond^
+||ofleaks.com^
 ||ofleaks.lol^
 ||ofleaks.site^
 ||ofleaks.tf^
@@ -672164,6 +672166,7 @@
 ||onlyfanleaks.me^
 ||onlyfans-adult.pages.dev^
 ||onlyfans-amateure.com^
+||onlyfans-app.com^
 ||onlyfans-catalog.com^
 ||onlyfans-chatsex-videos.pages.dev^
 ||onlyfans-dating-sex18-vip.pages.dev^
@@ -672186,6 +672189,7 @@
 ||onlyfans-leaked-softsexysuccubus.pages.dev^
 ||onlyfans-leakes.com^
 ||onlyfans-leaks-sbootyxxx.pages.dev^
+||onlyfans-leaks.com^
 ||onlyfans-model-sex-tape.pages.dev^
 ||onlyfans-models.com^
 ||onlyfans-naked-girl18xxx.pages.dev^
@@ -672203,13 +672207,33 @@
 ||onlyfans-stars.com^
 ||onlyfans-uk.com^
 ||onlyfans-vipxxx69.pages.dev^
+||onlyfans.app^
+||onlyfans.biz^
+||onlyfans.cc^
+||onlyfans.club^
+||onlyfans.co^
 ||onlyfans.com^
+||onlyfans.de^
 ||onlyfans.family^
+||onlyfans.fr^
+||onlyfans.fun^
+||onlyfans.info^
+||onlyfans.io^
+||onlyfans.link^
+||onlyfans.me^
+||onlyfans.net^
+||onlyfans.nl^
+||onlyfans.org^
 ||onlyfans.org.es^
+||onlyfans.pro^
+||onlyfans.shop^
 ||onlyfans.tv^
+||onlyfans.uk^
+||onlyfans.us^
 ||onlyfans.vin^
 ||onlyfans.win^
 ||onlyfans.wtf^
+||onlyfans.xxx^
 ||onlyfans1.top^
 ||onlyfans10.top^
 ||onlyfans11.top^
@@ -672286,6 +672310,8 @@
 ||onlyfans9.top^
 ||onlyfansadult-grup.pages.dev^
 ||onlyfansalternative.com^
+||onlyfansapi.com^
+||onlyfansapp.com^
 ||onlyfansbeautifulsex-717.pages.dev^
 ||onlyfansbeautifulsex-egl.pages.dev^
 ||onlyfansbeautifulsex.pages.dev^
@@ -672303,6 +672329,7 @@
 ||onlyfansc.com^
 ||onlyfanscamgirls.com^
 ||onlyfanscams.blogspot.com^
+||onlyfanscdn.com^
 ||onlyfanscomlunacandyxxx.pages.dev^
 ||onlyfansearcher.com^
 ||onlyfansenterprise.com^
@@ -672344,6 +672371,7 @@
 ||onlyfansirish.com^
 ||onlyfanskit.com^
 ||onlyfansleak.vip^
+||onlyfansleaked.com^
 ||onlyfansleaked.de^
 ||onlyfansleaked.site^
 ||onlyfansleaks.com^
@@ -672742,6 +672770,7 @@
 ||onlyleakedporn.com^
 ||onlyleakedxxx.com^
 ||onlyleakers.net^
+||onlyleaks.com^
 ||onlyleaks.fans^
 ||onlyleaks.fun^
 ||onlyleaks.me^
@@ -926217,6 +926246,8 @@
 ||tazzly.com^
 ||tazzporn.com^
 ||tazzy.org^
+||tb-addtest-1370638331.example.net^
+||tb-addtest-879285364.example.net^
 ||tb0.top^
 ||tb008.com^
 ||tb0922.tumblr.com^

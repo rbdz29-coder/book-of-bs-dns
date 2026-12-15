@@ -1,6 +1,6 @@
 # Book of BS - core (plain domains)
 # adult sites used for the hosts-file block (bulk feeds excluded)
-# 80047 entries. Domains only; no names or keywords.
+# 80175 entries. Domains only; no names or keywords.
 # Source: https://github.com/rbdz29-coder/book-of-bs-dns
 0.oldgyhogola.com
 0.xd-cdn.com
@@ -1360,6 +1360,7 @@ accesstoxxx.com
 account.analvids.com
 account.legalporno.com
 accounts.letsdoeit.com
+accounts.onlyfans.com
 accountsz.com
 acdn.18teenfuckmovie.com
 acdn.afrisx.com
@@ -1442,6 +1443,7 @@ admin.badadultgirls.com
 admin.dev.magento.mailgw.meetme.nl
 admin.maniaxdvd.com
 admin.oldpornsite.com
+admin.onlyfans.com
 admin.seekalot.com
 admin.sessotubo.com
 admireme.vip
@@ -1500,6 +1502,7 @@ ads.maleflixxx.tv
 ads.mofos.com
 ads.mucunki.com
 ads.myjizztube.com
+ads.onlyfans.com
 ads.outpersonals.com
 ads.passion.com
 ads.playboy.bg
@@ -1873,6 +1876,7 @@ affect3dstore.com
 affi-ecp.heydouga.com
 affiliate-cash.tied-angels.com
 affiliate.dtiserv.com
+affiliate.onlyfans.com
 affiliate.thedatingnetwork.com
 affiliates.bizarre-mature-sex.com
 affiliates.crakrevenue.com
@@ -1884,6 +1888,7 @@ affiliates.mature-toiletsluts.com
 affiliates.mature.eu
 affiliates.mature.nl
 affiliates.old-and-young-lesbians.com
+affiliates.onlyfans.com
 affiliates.outdoor-mature.com
 affiliates.playboy.com
 affiliates.playboyplus.com
@@ -3597,6 +3602,7 @@ api.lovense.com
 api.luscious.net
 api.newbienudes.com
 api.ng-source.com
+api.onlyfans.com
 api.pornhub.com
 api.redgifs.com
 api.rule34.xxx
@@ -3614,9 +3620,11 @@ apinaporn.com
 apiservice.ficool.com
 apiuni.4eappapi1.com
 apiv2.fansly.com
+apiv2.onlyfans.com
 apiv2.tik.porn
 apiv2.tik.porn.home
 apiv3.fansly.com
+apiv3.onlyfans.com
 apix.ogfap.com
 apk.its.porn
 apkevichar.in
@@ -3643,6 +3651,7 @@ app.camloo.com
 app.eestatics.com
 app.ficool.com
 app.myfreecams.com
+app.onlyfans.com
 app.pornmist.com
 app.pornshow.ai
 app.rule34.dev
@@ -3659,6 +3668,7 @@ appliveshow.com
 apply-for-sex.com
 appmmlive.com
 apps-ratgeber.com
+apps.onlyfans.com
 appuc.4eappapi1.com
 appuniswap.org
 appzplanet.com
@@ -4572,6 +4582,7 @@ assets.mfcimg.com
 assets.myfreecams.com
 assets.mylfcdn.net
 assets.nakedreel.com
+assets.onlyfans.com
 assets.porndig.com
 assets.pornobomba.vip
 assets.psmcdn.net
@@ -4756,6 +4767,7 @@ austria.sexfeuer.com
 austrian-angels.at
 auta.kopeda.com
 auteo.ai
+auth.onlyfans.com
 autoconfig.support.blondehoer.com
 autodiscover.cliphot69.cc
 autolinkweb.com
@@ -4924,6 +4936,7 @@ b.bestcontentproject.top
 b.boyfriendtv.com
 b.burungbergaris.xyz
 b.javbucks.com
+b.onlyfans.com
 b.pizdosya.cfd
 b.porngals4.com
 b.xd-cdn.com
@@ -6569,6 +6582,7 @@ blog.layered-nylons.com
 blog.masturbate2gether.com
 blog.mrpinks.com
 blog.nudeactors.com
+blog.onlyfans.com
 blog.pinkworld.com
 blog.pornbookmarks.online
 blog.porndiscounts.com
@@ -7390,6 +7404,8 @@ buddylead.com
 bueroservice-krueger.de
 bufazoo.com
 buffies.booru.org
+bug.onlyfans.com
+bug1.onlyfans.com
 bug2.onlyfans.com
 buggykiting.pl
 bugwa.com
@@ -7612,6 +7628,7 @@ c.kazahskoe-porno.ru
 c.kazakh-porn.ru
 c.kz-seks.ru
 c.mom2fuck.com
+c.onlyfans.com
 c.opfourpro.org
 c.pornolomka3.com
 c.pornxp.cc
@@ -8168,6 +8185,7 @@ cardioritmoclinica.com.br
 cardonenergy.uk
 cards.virtuagirlhd.com
 cardsgate-cs.com
+careers.onlyfans.com
 careful.garden
 carelessnaked.com
 caribbeancom.com
@@ -8656,6 +8674,7 @@ cdn.nudemodels.sexy
 cdn.nudepussy.live
 cdn.ogfap.com
 cdn.only-brunettes.com
+cdn.onlyfans.com
 cdn.onlyindian.net
 cdn.onlyindianx.cc
 cdn.oohporno.com
@@ -9052,6 +9071,7 @@ cdn1.nakedteens18.com
 cdn1.newteenporn.pro
 cdn1.nu-bay.com
 cdn1.nudeteenphotos.com
+cdn1.onlyfans.com
 cdn1.photos.dansmovies.com
 cdn1.porn-hd-videos.com
 cdn1.porn-hd.xxx
@@ -9555,6 +9575,7 @@ cdn3.nude-art.net
 cdn3.nude-pics.org
 cdn3.nudegirls.wiki
 cdn3.nudepussy.live
+cdn3.onlyfans.com
 cdn3.phica.net
 cdn3.porn-hd-videos.com
 cdn3.porn-hd.xxx
@@ -9726,6 +9747,7 @@ cdn4.momporn1.com
 cdn4.mypornvid.fun
 cdn4.newteenporn.pro
 cdn4.nu-bay.com
+cdn4.onlyfans.com
 cdn4.photos.dansmovies.com
 cdn4.porn-hd-videos.com
 cdn4.porn-hd.xxx
@@ -9853,6 +9875,7 @@ cdn5.momporn1.com
 cdn5.mypornvid.fun
 cdn5.newteenporn.pro
 cdn5.nu-bay.com
+cdn5.onlyfans.com
 cdn5.porn-hd-videos.com
 cdn5.porn-hd.xxx
 cdn5.porn-video-tube.com
@@ -9939,6 +9962,7 @@ cdn6.maturepornvideos.xxx
 cdn6.momonster.space
 cdn6.mypornvid.fun
 cdn6.nu-bay.com
+cdn6.onlyfans.com
 cdn6.porn-hd.xxx
 cdn6.porn7.xxx
 cdn6.pornbl.com
@@ -10016,6 +10040,7 @@ cdn7.maturepornvideos.xxx
 cdn7.momonster.space
 cdn7.mypornvid.fun
 cdn7.nu-bay.com
+cdn7.onlyfans.com
 cdn7.porn-hd.xxx
 cdn7.porn-hd.xxx.asus
 cdn7.porn7.net
@@ -10098,6 +10123,7 @@ cdn8.momonster.space
 cdn8.mypornvid.co
 cdn8.mypornvid.fun
 cdn8.nu-bay.com
+cdn8.onlyfans.com
 cdn8.porn-hd.xxx
 cdn8.porn7.xxx
 cdn8.pornbl.com
@@ -10384,6 +10410,7 @@ cesky-sex.cz
 cetakkerudung.com
 ceylanogullari.com
 cf.jeedoo.com
+cf.onlyfans.com
 cf.pornxp.cc
 cf.static.xxxbunker.com
 cfake.com
@@ -11423,6 +11450,7 @@ condomfish.com
 conejox.com
 confessionangel.canalblog.com
 congdongx.com
+connect.onlyfans.com
 connectrural.uk
 conorcoxxx.com
 conquerorofvirgins.com
@@ -11613,11 +11641,13 @@ coolvibes.xyz
 coolvintageporn.com
 coomeet.me
 coomer.party
+coomer.st
 coomer.su
 coool.porn
 copro.pw
 copypornhub.xyz
 copyrait.angelfire.com
+copyright.onlyfans.com
 copyrightverified.com
 coqfuq.com
 coqnu.com
@@ -11835,7 +11865,9 @@ creativeporn.com
 creatives.cliphunter.com
 creatives.pichunter.com
 creativesarabs.com
+creator.onlyfans.com
 creators.deepfake.com
+creators.onlyfans.com
 creators.sex.com
 credem.co
 credibility-ru.tlsext.com
@@ -12298,6 +12330,7 @@ d-s.io
 d-serv.net
 d.e87hjjphs2.com
 d.mom2fuck.com
+d.onlyfans.com
 d.porno-kazashki.ru
 d.pornolomka3.com
 d.pornxp.cc
@@ -12559,6 +12592,7 @@ dash-s7-n10-nl-cdn.eporner.com
 dash-s8-n10-nl-cdn.eporner.com
 dash.free-cam.org
 dashastrip.top
+dashboard.onlyfans.com
 dashcup.xyz
 dashporn.club
 dashxh.site
@@ -13491,6 +13525,7 @@ deutschsex.hundin.org
 deutschsexfilm.com
 dev.cockyboys.com
 dev.doublepimp.com
+dev.onlyfans.com
 dev.sexsaoy.com
 devahy.org
 devarto.ru
@@ -13777,6 +13812,7 @@ dm-ph.rdtcdn.com
 dm-weddings.com
 dm.rdtcdn.com
 dmaxpesca.com.es
+dmca.onlyfans.com
 dmca.videking.com
 dmhy.anoneko.com
 dmm.co.jp
@@ -13795,6 +13831,7 @@ dobryprivat.cz
 docjohnson.com
 docs-lab.com
 docs.hentai.xxx
+docs.onlyfans.com
 doctor-adventures.xlogz.com
 doctor-dx.com
 doctor-tampa.com
@@ -14280,6 +14317,7 @@ e-stokard.be
 e-x.xyz
 e.bondagevalley.cc
 e.ebalka.nl
+e.onlyfans.com
 e.porkahd.co
 e.porkahd.one
 e.pornoaer.one
@@ -14472,6 +14510,7 @@ edecorhome.com
 edenamateur.com
 edenfantasys.com
 edeshye.newgrounds.com
+edge.onlyfans.com
 edgehub.co
 editworks.co.in
 edmedicationguide.com
@@ -14650,6 +14689,7 @@ em-tz.phncdn.com
 em.phncdn.com
 em.rdtcdn.com
 em.ypncdn.com
+email.onlyfans.com
 emailadmin.xyz
 emaporn.com
 emb.lovebondage.pro
@@ -16274,6 +16314,7 @@ fanleaks.club
 fanlistings.angelic-trust.net
 fanpay.org
 fans-here.com
+fans.onlyfans.com
 fansleaks.com
 fanslist.com
 fansly.com
@@ -16900,6 +16941,7 @@ filejoker.net
 filemonster.org
 files.adultiptv.net
 files.faproulette.co
+files.onlyfans.com
 files3.shopmaker.com
 filesmonster.tv
 filesmonsterclub.com
@@ -20513,6 +20555,7 @@ go.moaroffers.com
 go.myavlive.com
 go.mypornolab.biz
 go.mypornolab.vip
+go.onlyfans.com
 go.qfilm.tv
 go.redwap.tv
 go.rmshqa.com
@@ -22103,6 +22146,7 @@ hellpornx.com
 helltaker.booru.org
 helltraffic.com
 help.fansly.com
+help.onlyfans.com
 help.pornhub.com
 helparea.xyz
 helpingyourboyfriend.org
@@ -22698,6 +22742,7 @@ hls-hw.xnxx-cdn.com
 hls-hw.xvideos-cdn.com
 hls.hentaicity.com
 hls.mobilepornmovies.com
+hls.onlyfans.com
 hls.static.reallifecam.com
 hls.strpst.com
 hls1-l3.xvideos-cdn.com
@@ -24017,6 +24062,7 @@ i.jizzberry.com
 i.kazahskoe-porno.ru
 i.likeporno.ink
 i.mylust.com
+i.onlyfans.com
 i.penisbot.com
 i.pixxxels.cc
 i.porn112.com
@@ -24362,6 +24408,7 @@ id.newboys.biz
 id.nicexgirl.com
 id.nlsexfilms.net
 id.norskporno.sbs
+id.onlyfans.com
 id.pantyxart.com
 id.pantyxgirl.com
 id.pantyxpic.com
@@ -24512,6 +24559,7 @@ idoldouganew.com
 idolporno.com
 idols69.com
 idolzone.blog137.fc2.com
+idv.onlyfans.com
 idvapi.fansly.com
 idwood.eu
 idxmovie21.hair
@@ -24711,6 +24759,7 @@ images.nonstopfap.com
 images.nubilefilms.com
 images.nubiles-porn.com
 images.nudexxxpictures.com
+images.onlyfans.com
 images.partie-privee.com
 images.perfectteenfuck.com
 images.pimproll.com
@@ -24991,6 +25040,7 @@ img.nangcucz.link
 img.nicexgirl.com
 img.o-be.com
 img.only40.com
+img.onlyfans.com
 img.oosex.net
 img.pantyxart.com
 img.pantyxgirl.com
@@ -25301,6 +25351,7 @@ img2.lingeriexgirl.com
 img2.metaxgirl.com
 img2.metaxpic.com
 img2.nicexgirl.com
+img2.onlyfans.com
 img2.oosex.net
 img2.pantyxart.com
 img2.pantyxgirl.com
@@ -29503,6 +29554,7 @@ jmp.awempire.com
 jmsconstrutora.com.br
 joannaangel.com
 joannaangelbucks.com
+jobs.onlyfans.com
 jobsbdtoday.com
 jock-spank.com
 jock2go.eu
@@ -30889,6 +30941,7 @@ lefados.xyz
 legal-porno.com
 legal-porno.ru
 legal-virgins.com
+legal.onlyfans.com
 legalanalporn.com
 legalnoporno.com
 legalporn0.com
@@ -31325,6 +31378,7 @@ lingeriexxxtubes.com
 lingeriexxxvideo.com
 link-o-rama.com
 link.enf-cmnf.com
+link.onlyfans.com
 link4game.com
 link77.site
 linkclipsex.com
@@ -31338,6 +31392,7 @@ linkpluslinkplus-bhgahubsbfeectf2.z01.azurefd.net
 linkpremiado.com.br
 linkrosa.com.br
 links-and-traffic.com
+links.onlyfans.com
 links.outster.com
 links.pimproll.com
 links.sexlist.com
@@ -31442,6 +31497,7 @@ live.fc2.com
 live.hegre.com
 live.mm1cloud.com
 live.mycamtv.com
+live.onlyfans.com
 live.pornamigo.com
 live.pornpics.com
 live.sex
@@ -31714,6 +31770,7 @@ logex.com.tr
 logger007.cam4.com
 logicporn.com
 login.d2pass.com
+login.onlyfans.com
 login.playboy.com
 login.riadanda.com
 login.sankakucomplex.com
@@ -32220,6 +32277,7 @@ m.newbienudes.com
 m.nudexxxpictures.com
 m.nuvid.tv
 m.onenightfriend.com
+m.onlyfans.com
 m.perfectgirls.net
 m.perfektdamen.co
 m.phimsex18.tv
@@ -32453,6 +32511,7 @@ mail.hentai34.com
 mail.ismporno.com
 mail.maniacdiaries.nl
 mail.masturbationlist.com
+mail.onlyfans.com
 mail.passionforporn.net
 mail.phatfetishes.com
 mail.pornhub.com
@@ -32710,6 +32769,7 @@ markbox.newgrounds.com
 market1.the-adult-company.com
 market2.the-adult-company.com
 marketcockpit.co
+marketing.onlyfans.com
 marrion-av.com
 marry-bella.com
 mart4angel.freeuk.com
@@ -33329,6 +33389,7 @@ media.mot3atbestbordels.info
 media.nonktube.com
 media.oboobs.ru
 media.only-brunettes.com
+media.onlyfans.com
 media.pileoffiles.com
 media.pinkworld.com
 media.porn.com
@@ -36175,6 +36236,7 @@ newpornpic.com
 newpornreport.com
 newpornsearch.com
 newporntv.me
+news.onlyfans.com
 news.r18.com
 news.tokimeki-s.com
 news.tokyo-hot.com
@@ -37441,12 +37503,14 @@ odkazy.seznam.cz
 odlichnaporno.com
 ods.manyvids.com
 of2leaks.co
+ofcdn.com
 offer-fr.tlsext.com
 offerhost.ru
 officesex101.com
 officesexjp.com
 officialcenter.xyz
 offporn.com
+ofleaks.com
 ofleakshub.com
 ofleakss.com
 ofporno.ru
@@ -37858,8 +37922,35 @@ onlyfams.tv
 onlyfams.vip
 onlyfan.click
 onlyfanc.online
+onlyfans-app.com
+onlyfans-leaks.com
+onlyfans.app
+onlyfans.biz
+onlyfans.cc
+onlyfans.club
+onlyfans.co
 onlyfans.com
+onlyfans.de
+onlyfans.fr
+onlyfans.fun
+onlyfans.info
+onlyfans.io
+onlyfans.link
+onlyfans.me
+onlyfans.net
+onlyfans.nl
+onlyfans.org
+onlyfans.pro
+onlyfans.shop
+onlyfans.tv
+onlyfans.uk
+onlyfans.us
+onlyfans.xxx
+onlyfansapi.com
+onlyfansapp.com
+onlyfanscdn.com
 onlyfansfinders.com
+onlyfansleaked.com
 onlyfansleaks.com
 onlyfansleaks.fun
 onlyfansmap.com
@@ -37917,6 +38008,7 @@ onlyindianxporn.com
 onlyindo.com
 onlyjavhd.com
 onlyjerk.net
+onlyleaks.com
 onlyleaks.fun
 onlylesbiansporn.com
 onlylesbiantube.com
@@ -39447,6 +39539,7 @@ partie-privee.com
 partners.adultadworld.com
 partners.camsoda.com
 partners.metartmoney.com
+partners.onlyfans.com
 partners.pornhub.com
 partners.streamray.com
 partners.xhamster.com
@@ -39486,6 +39579,8 @@ paulsmilfs.com
 paulsnetwork.com
 pawg.com
 pawn.se
+pay.onlyfans.com
+payments.onlyfans.com
 payperminute.live
 payserve.com
 paysitepornlist.com
@@ -44867,6 +44962,7 @@ princessfemdom.com
 princeyahshua.com
 printiloveu.com
 printrollup.ro
+privacy.onlyfans.com
 privatamateure.com
 private-angels.net
 private-com.ru
@@ -45608,6 +45704,7 @@ r-us.tsyndicate.com
 r.archertube.com
 r.erohabu.com
 r.foxgay.com
+r.onlyfans.com
 r.sex-toplista.zy.pl
 r.tropictube.com
 r18.com
@@ -47118,6 +47215,7 @@ s.liveanal.tv
 s.lolsex.eu
 s.megsrv.com
 s.only-brunettes.com
+s.onlyfans.com
 s.pemsrv.com
 s.phimsexvip.cc
 s.pornoaer.link
@@ -50026,6 +50124,7 @@ shooshtime.club
 shooshtime.com
 shop-brigite.com
 shop.literotica.com
+shop.onlyfans.com
 shop.openerotik.com
 shop.peeing-outdoors.com
 shop.playboy.de
@@ -50173,7 +50272,9 @@ simontokx.cfd
 simontokx.quest
 simpak.ru
 simpcity-su.com
+simpcity.cr
 simpcity.fans
+simpcity.is
 simpcity.love
 simpcity.su
 simplenu.com
@@ -50935,6 +51036,7 @@ st3.xhamster.com
 st4.xhamster.com
 stabhi.com
 stage-adn.pornhub.com
+staging.onlyfans.com
 stake-nl.tlsext.com
 stal-sever.ru
 stallionanimalsex.com
@@ -51201,11 +51303,13 @@ static19.hentai-img.com
 static2-ma-ht.project1content.com
 static2.dditscdn.com
 static2.hentai-img.com
+static2.onlyfans.com
 static2.porn-images-xxx.com
 static2.upornia.org
 static20.hentai-img.com
 static3.dditscdn.com
 static3.hentai-img.com
+static3.onlyfans.com
 static3.porn-images-xxx.com
 static3.staticporn.cc
 static3.upornia.org
@@ -51249,6 +51353,7 @@ statstools.porn.fr
 statsv3.carpediem.fr
 status.chaturbate.com
 status.fikfap.com
+status.onlyfans.com
 statvideo.xmodels-live.ch
 staxus.com
 stayhomeporntubes.net
@@ -51400,6 +51505,7 @@ stream.highwebmedia.com
 stream.iporntv.info
 stream.nudezz.com
 stream.nudzz.com
+stream.onlyfans.com
 stream.porn-loop.net
 stream.pussyharem.com
 stream.quatvn.lol
@@ -51730,6 +51836,7 @@ supjavhd.com
 supjavx.com
 suppinpin.com
 support.brazzers.com
+support.onlyfans.com
 support.sextronix.com
 support.stripchat.com
 supportlivecam.com
@@ -52027,6 +52134,7 @@ t.htvncdn.net
 t.irtyd.com
 t.kentaweb.com
 t.nudeblackporn.com
+t.onlyfans.com
 t.perfecttitspics.com
 t.pornheed.com
 t.pornobom.org
@@ -52294,6 +52402,8 @@ taxindecente.com
 taylorbow.xlogz.com
 taylorswiftipsum.com
 tazzgay.com
+tb-addtest-1370638331.example.net
+tb-addtest-879285364.example.net
 tb.sb-cd.com
 tb1.sb-cd.com
 tb2.sb-cd.com
@@ -53083,11 +53193,13 @@ terebon.cloud
 terebon.net
 terhes-szex.hu
 terk.nl
+terms.onlyfans.com
 terrorxxx.com
 tesaog.com.br
 tescobk.com
 tescort.com
 test.nackt.gallery
+test.onlyfans.com
 test.sexyxxx.biz
 test.theporn.house
 test2.my-pic.eu
@@ -53878,7 +53990,9 @@ thumbs1.xnxxx.rocks
 thumbs1.xxnx.top
 thumbs1.xxnxx.click
 thumbs1.xxxfree.pro
+thumbs2.onlyfans.com
 thumbs2.redgifs.com
+thumbs3.onlyfans.com
 thumbs3.smartmovies.net
 thumbs54.redgifs.com
 thumbsweek.com
@@ -56105,10 +56219,12 @@ upincestxxx.com
 upjav.cc
 uplay-istrip.com
 upload.luscious.net
+upload.onlyfans.com
 upload.pornhub.com
 upload.pornve.com
 upload.youngporntgp.com
 uploadhouse.com
+uploads.onlyfans.com
 uploadyourporn.com
 uplooti.com
 uplust.com
@@ -56404,6 +56520,7 @@ vast.livejasmin.com
 vast.yurivideo.com
 vataa.com
 vaterfickttochter.com
+vault.onlyfans.com
 vavporn.com
 vaygren.com
 vazeplacement.in
@@ -56944,6 +57061,7 @@ video.mypornolab.vip
 video.nangiphotos.com
 video.nashdom76.ru
 video.nudevista.com
+video.onlyfans.com
 video.porneq.com
 video.porno-hd.xxx
 video.pornomilf.vip
@@ -57126,6 +57244,7 @@ videos.galleries.pornpros.com
 videos.hot-hard-porn.com
 videos.milf.dk
 videos.mylesbianporn.com
+videos.onlyfans.com
 videos.pink
 videos.porndig.com
 videos.porno-zona.com
@@ -59098,11 +59217,16 @@ wpbuddy.net
 wporncomics.com
 wpx.bio
 wqw.planetsuzy.org
+ws.onlyfans.com
+ws1.onlyfans.com
 ws2.onlyfans.com
+ws3.onlyfans.com
 ws3.staticporn.cc
 wsexcomics.com
+wsv2.onlyfans.com
 wsv3.4eappapi1.com
 wsv3.fansly.com
+wsv3.onlyfans.com
 wt.eroticmatch.com
 wt.sexsearch.com
 wt.sexsearchcom.com
@@ -63728,6 +63852,7 @@ www.fapd.com
 www.fapdex.com
 www.fapdu.com
 www.fapdungeon.com
+www.fapello.com
 www.fapfiles.org
 www.fapgay.com
 www.fapguru.com
@@ -68471,7 +68596,10 @@ www.onlyblowjob.com
 www.onlydesiporn.com
 www.onlydudes.com
 www.onlyfan.click
+www.onlyfans.co
 www.onlyfans.com
+www.onlyfans.net
+www.onlyfans.org
 www.onlyfatchiks.com
 www.onlyflashporn.com
 www.onlygaymen.com

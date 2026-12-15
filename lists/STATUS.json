@@ -3,6 +3,7 @@
     "Book of BS 2026-Q4 AI body and swap sites.xlsx",
     "Book of BS 2026-Q4 Boobpedia and Babepedia names.xlsx",
     "Book of BS 2026-Q4.xlsx",
+    "Book of BS Additions.xlsx",
     "Book of BS.xlsx"
   ],
   "counts": {
@@ -11,12 +12,12 @@
       "adguard_rules": 107
     },
     "core": {
-      "domains": 80047,
-      "adguard_rules": 50784
+      "domains": 80175,
+      "adguard_rules": 50819
     },
     "full": {
-      "domains": 1136715,
-      "adguard_rules": 1087122
+      "domains": 1136839,
+      "adguard_rules": 1087153
     }
   },
   "names_in_book_not_published": 145744,
