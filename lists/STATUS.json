@@ -12,11 +12,11 @@
       "adguard_rules": 107
     },
     "core": {
-      "domains": 80175,
+      "domains": 80225,
       "adguard_rules": 50819
     },
     "full": {
-      "domains": 1136839,
+      "domains": 1136889,
       "adguard_rules": 1087153
     }
   },

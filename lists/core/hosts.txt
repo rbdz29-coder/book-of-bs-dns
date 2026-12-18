@@ -1,6 +1,6 @@
 # Book of BS - core (hosts format)
 # adult sites used for the hosts-file block (bulk feeds excluded)
-# 80175 entries. Domains only; no names or keywords.
+# 80225 entries. Domains only; no names or keywords.
 # Source: https://github.com/rbdz29-coder/book-of-bs-dns
 0.0.0.0 0.oldgyhogola.com
 0.0.0.0 0.xd-cdn.com
@@ -3587,6 +3587,7 @@
 0.0.0.0 api.eplay.com
 0.0.0.0 api.ero-advertising.com
 0.0.0.0 api.ersties.com
+0.0.0.0 api.fansly.com
 0.0.0.0 api.faphouse.com
 0.0.0.0 api.fapinstructor.com
 0.0.0.0 api.fikfap.com
@@ -3621,10 +3622,12 @@
 0.0.0.0 apiuni.4eappapi1.com
 0.0.0.0 apiv2.fansly.com
 0.0.0.0 apiv2.onlyfans.com
+0.0.0.0 apiv2.sextpanther.com
 0.0.0.0 apiv2.tik.porn
 0.0.0.0 apiv2.tik.porn.home
 0.0.0.0 apiv3.fansly.com
 0.0.0.0 apiv3.onlyfans.com
+0.0.0.0 apiv3.sextpanther.com
 0.0.0.0 apix.ogfap.com
 0.0.0.0 apk.its.porn
 0.0.0.0 apkevichar.in
@@ -3649,12 +3652,14 @@
 0.0.0.0 app.4eappapi1.com
 0.0.0.0 app.camloo.com
 0.0.0.0 app.eestatics.com
+0.0.0.0 app.fansly.com
 0.0.0.0 app.ficool.com
 0.0.0.0 app.myfreecams.com
 0.0.0.0 app.onlyfans.com
 0.0.0.0 app.pornmist.com
 0.0.0.0 app.pornshow.ai
 0.0.0.0 app.rule34.dev
+0.0.0.0 app.sextpanther.com
 0.0.0.0 app.wemena.com
 0.0.0.0 app567lives.com
 0.0.0.0 appcastingcouchx.com
@@ -4575,6 +4580,7 @@
 0.0.0.0 assets-l3.flixcdn.com
 0.0.0.0 assets-widget-ah.flixcdn.com
 0.0.0.0 assets.erogames.com
+0.0.0.0 assets.fansly.com
 0.0.0.0 assets.flyflv.com
 0.0.0.0 assets.fuckyoucash.com
 0.0.0.0 assets.luscious.net
@@ -4587,6 +4593,7 @@
 0.0.0.0 assets.pornobomba.vip
 0.0.0.0 assets.psmcdn.net
 0.0.0.0 assets.sb-cd.com
+0.0.0.0 assets.sextpanther.com
 0.0.0.0 assets.sharesome.com
 0.0.0.0 assets.strpst.com
 0.0.0.0 assets.tukif.com
@@ -6097,8 +6104,11 @@
 0.0.0.0 beszamolok.com
 0.0.0.0 beta-api.cams.com
 0.0.0.0 beta.e621.net
+0.0.0.0 beta.fansly.com
 0.0.0.0 beta.members.naughtyamerica.com
+0.0.0.0 beta.onlyfans.com
 0.0.0.0 beta.sankakucomplex.com
+0.0.0.0 beta.sextpanther.com
 0.0.0.0 betabooru.donmai.us
 0.0.0.0 betacash.com
 0.0.0.0 betatexon.top
@@ -8561,6 +8571,7 @@
 0.0.0.0 cdn.epicbikini.com
 0.0.0.0 cdn.erocurves.com
 0.0.0.0 cdn.eroticbeauties.net
+0.0.0.0 cdn.fansly.com
 0.0.0.0 cdn.fapality.com
 0.0.0.0 cdn.feeds.videosz.com
 0.0.0.0 cdn.fellatiojapan.com
@@ -8755,6 +8766,7 @@
 0.0.0.0 cdn.sex4arab.xxx.home
 0.0.0.0 cdn.sexadept.com
 0.0.0.0 cdn.sexedchat.com
+0.0.0.0 cdn.sextpanther.com
 0.0.0.0 cdn.sexual-babes.com
 0.0.0.0 cdn.sexual-teens.com
 0.0.0.0 cdn.sexuhot.com
@@ -9003,6 +9015,7 @@
 0.0.0.0 cdn1.dosexvideo.com
 0.0.0.0 cdn1.eroticapic.net
 0.0.0.0 cdn1.eroticartimages.com
+0.0.0.0 cdn1.fansly.com
 0.0.0.0 cdn1.freemilfs.tv
 0.0.0.0 cdn1.freesex.pro
 0.0.0.0 cdn1.freeteensex.pro
@@ -9106,6 +9119,7 @@
 0.0.0.0 cdn1.sexmature.xxx
 0.0.0.0 cdn1.sexmovies.su
 0.0.0.0 cdn1.sexmovr.com
+0.0.0.0 cdn1.sextpanther.com
 0.0.0.0 cdn1.sexvid.porn
 0.0.0.0 cdn1.sexvid.pro
 0.0.0.0 cdn1.sexvid.xxx
@@ -9270,6 +9284,7 @@
 0.0.0.0 cdn2.dosexvideo.com
 0.0.0.0 cdn2.eroticapic.net
 0.0.0.0 cdn2.eroticartimages.com
+0.0.0.0 cdn2.fansly.com
 0.0.0.0 cdn2.freemilfs.tv
 0.0.0.0 cdn2.freesex.pro
 0.0.0.0 cdn2.freeteensex.pro
@@ -9374,6 +9389,7 @@
 0.0.0.0 cdn2.sexmature.xxx
 0.0.0.0 cdn2.sexmovies.su
 0.0.0.0 cdn2.sexmovr.com
+0.0.0.0 cdn2.sextpanther.com
 0.0.0.0 cdn2.sexvid.xxx
 0.0.0.0 cdn2.sexvideo10.com
 0.0.0.0 cdn2.sexvideo12.com
@@ -9605,6 +9621,7 @@
 0.0.0.0 cdn3.sexmature.xxx
 0.0.0.0 cdn3.sexmovies.su
 0.0.0.0 cdn3.sexmovr.com
+0.0.0.0 cdn3.sextpanther.com
 0.0.0.0 cdn3.sexvid.xxx
 0.0.0.0 cdn3.sexvideo10.com
 0.0.0.0 cdn3.sexvideo12.com
@@ -10480,7 +10497,10 @@
 0.0.0.0 chat-webcams.com
 0.0.0.0 chat.adultfriendfinder.com
 0.0.0.0 chat.chaturbate.lu
+0.0.0.0 chat.fansly.com
 0.0.0.0 chat.girl.live
+0.0.0.0 chat.onlyfans.com
+0.0.0.0 chat.sextpanther.com
 0.0.0.0 chat.sexy
 0.0.0.0 chat.talkdirtyai.com
 0.0.0.0 chat18.webcam
@@ -11450,7 +11470,9 @@
 0.0.0.0 conejox.com
 0.0.0.0 confessionangel.canalblog.com
 0.0.0.0 congdongx.com
+0.0.0.0 connect.fansly.com
 0.0.0.0 connect.onlyfans.com
+0.0.0.0 connect.sextpanther.com
 0.0.0.0 connectrural.uk
 0.0.0.0 conorcoxxx.com
 0.0.0.0 conquerorofvirgins.com
@@ -13525,8 +13547,10 @@
 0.0.0.0 deutschsexfilm.com
 0.0.0.0 dev.cockyboys.com
 0.0.0.0 dev.doublepimp.com
+0.0.0.0 dev.fansly.com
 0.0.0.0 dev.onlyfans.com
 0.0.0.0 dev.sexsaoy.com
+0.0.0.0 dev.sextpanther.com
 0.0.0.0 devahy.org
 0.0.0.0 devarto.ru
 0.0.0.0 deviantass.com
@@ -14689,7 +14713,9 @@
 0.0.0.0 em.phncdn.com
 0.0.0.0 em.rdtcdn.com
 0.0.0.0 em.ypncdn.com
+0.0.0.0 email.fansly.com
 0.0.0.0 email.onlyfans.com
+0.0.0.0 email.sextpanther.com
 0.0.0.0 emailadmin.xyz
 0.0.0.0 emaporn.com
 0.0.0.0 emb.lovebondage.pro
@@ -22148,6 +22174,7 @@
 0.0.0.0 help.fansly.com
 0.0.0.0 help.onlyfans.com
 0.0.0.0 help.pornhub.com
+0.0.0.0 help.sextpanther.com
 0.0.0.0 helparea.xyz
 0.0.0.0 helpingyourboyfriend.org
 0.0.0.0 helplessfucking.com
@@ -24561,6 +24588,8 @@
 0.0.0.0 idolzone.blog137.fc2.com
 0.0.0.0 idv.onlyfans.com
 0.0.0.0 idvapi.fansly.com
+0.0.0.0 idvapi.onlyfans.com
+0.0.0.0 idvapi.sextpanther.com
 0.0.0.0 idwood.eu
 0.0.0.0 idxmovie21.hair
 0.0.0.0 idxxx.net
@@ -32225,6 +32254,7 @@
 0.0.0.0 m.eporner.com
 0.0.0.0 m.eroprofile.com
 0.0.0.0 m.escortdirectory.com
+0.0.0.0 m.fansly.com
 0.0.0.0 m.fapix.porn
 0.0.0.0 m.ficool.com
 0.0.0.0 m.flirt.com
@@ -32321,6 +32351,7 @@
 0.0.0.0 m.sex-studentki.guru
 0.0.0.0 m.sexhay.biz
 0.0.0.0 m.sexsub.xyz
+0.0.0.0 m.sextpanther.com
 0.0.0.0 m.sextvx.com
 0.0.0.0 m.sexu.com
 0.0.0.0 m.sexyfuckgames.com
@@ -32504,6 +32535,7 @@
 0.0.0.0 mail.asianladyboycum.com
 0.0.0.0 mail.bigtitfucks.com
 0.0.0.0 mail.eromasu.com
+0.0.0.0 mail.fansly.com
 0.0.0.0 mail.free-lesbian-pic.in
 0.0.0.0 mail.fuxnxx.com
 0.0.0.0 mail.gangbangfestijn.nl
@@ -32516,6 +32548,7 @@
 0.0.0.0 mail.phatfetishes.com
 0.0.0.0 mail.pornhub.com
 0.0.0.0 mail.rawdollars.com
+0.0.0.0 mail.sextpanther.com
 0.0.0.0 mail.streamxxx.me
 0.0.0.0 mail.tnaflix.com
 0.0.0.0 mail.wxqcbxg.com
@@ -33355,6 +33388,7 @@
 0.0.0.0 media.dogcumshot.net
 0.0.0.0 media.dogmovie.net
 0.0.0.0 media.efukt.com
+0.0.0.0 media.fansly.com
 0.0.0.0 media.fantasy4you.info
 0.0.0.0 media.freeones.com
 0.0.0.0 media.fuqer.com
@@ -33400,6 +33434,7 @@
 0.0.0.0 media.rasazrak.info
 0.0.0.0 media.sexinyourcity.com
 0.0.0.0 media.sexmix.net
+0.0.0.0 media.sextpanther.com
 0.0.0.0 media.stickamgirls.co.uk
 0.0.0.0 media.sticking.com
 0.0.0.0 media.the-adult-company.com
@@ -39580,7 +39615,9 @@
 0.0.0.0 pawg.com
 0.0.0.0 pawn.se
 0.0.0.0 pay.onlyfans.com
+0.0.0.0 payments.fansly.com
 0.0.0.0 payments.onlyfans.com
+0.0.0.0 payments.sextpanther.com
 0.0.0.0 payperminute.live
 0.0.0.0 payserve.com
 0.0.0.0 paysitepornlist.com
@@ -50123,11 +50160,13 @@
 0.0.0.0 shooshtime.club
 0.0.0.0 shooshtime.com
 0.0.0.0 shop-brigite.com
+0.0.0.0 shop.fansly.com
 0.0.0.0 shop.literotica.com
 0.0.0.0 shop.onlyfans.com
 0.0.0.0 shop.openerotik.com
 0.0.0.0 shop.peeing-outdoors.com
 0.0.0.0 shop.playboy.de
+0.0.0.0 shop.sextpanther.com
 0.0.0.0 shop.sexwithemily.com
 0.0.0.0 shopescort.net
 0.0.0.0 shopgiggles.com
@@ -51036,7 +51075,9 @@
 0.0.0.0 st4.xhamster.com
 0.0.0.0 stabhi.com
 0.0.0.0 stage-adn.pornhub.com
+0.0.0.0 staging.fansly.com
 0.0.0.0 staging.onlyfans.com
+0.0.0.0 staging.sextpanther.com
 0.0.0.0 stake-nl.tlsext.com
 0.0.0.0 stal-sever.ru
 0.0.0.0 stallionanimalsex.com
@@ -51448,9 +51489,11 @@
 0.0.0.0 storage.erogames.com
 0.0.0.0 storage.xnxx-games.com
 0.0.0.0 store.digitaldesire.com
+0.0.0.0 store.fansly.com
 0.0.0.0 store.onlyfans.com
 0.0.0.0 store.playboy.com
 0.0.0.0 store.pornhub.com
+0.0.0.0 store.sextpanther.com
 0.0.0.0 store4porn.com
 0.0.0.0 storiesonline.net
 0.0.0.0 stormileon.camperformer.club
@@ -56218,10 +56261,12 @@
 0.0.0.0 upincestxxx.com
 0.0.0.0 upjav.cc
 0.0.0.0 uplay-istrip.com
+0.0.0.0 upload.fansly.com
 0.0.0.0 upload.luscious.net
 0.0.0.0 upload.onlyfans.com
 0.0.0.0 upload.pornhub.com
 0.0.0.0 upload.pornve.com
+0.0.0.0 upload.sextpanther.com
 0.0.0.0 upload.youngporntgp.com
 0.0.0.0 uploadhouse.com
 0.0.0.0 uploads.onlyfans.com
@@ -59217,7 +59262,9 @@
 0.0.0.0 wporncomics.com
 0.0.0.0 wpx.bio
 0.0.0.0 wqw.planetsuzy.org
+0.0.0.0 ws.fansly.com
 0.0.0.0 ws.onlyfans.com
+0.0.0.0 ws.sextpanther.com
 0.0.0.0 ws1.onlyfans.com
 0.0.0.0 ws2.onlyfans.com
 0.0.0.0 ws3.onlyfans.com
@@ -59227,6 +59274,7 @@
 0.0.0.0 wsv3.4eappapi1.com
 0.0.0.0 wsv3.fansly.com
 0.0.0.0 wsv3.onlyfans.com
+0.0.0.0 wsv3.sextpanther.com
 0.0.0.0 wt.eroticmatch.com
 0.0.0.0 wt.sexsearch.com
 0.0.0.0 wt.sexsearchcom.com
@@ -63819,6 +63867,7 @@
 0.0.0.0 www.fancentro.com
 0.0.0.0 www.fanlistings.angelic-trust.net
 0.0.0.0 www.fansly.com
+0.0.0.0 www.fanslyleaks.net
 0.0.0.0 www.fantadream.com
 0.0.0.0 www.fantasista-av.com
 0.0.0.0 www.fantasti.cc
@@ -71268,6 +71317,7 @@
 0.0.0.0 www.sextopone.pro
 0.0.0.0 www.sextownx.com
 0.0.0.0 www.sextoys.com
+0.0.0.0 www.sextpanther.com
 0.0.0.0 www.sextracker.com
 0.0.0.0 www.sextrax.org
 0.0.0.0 www.sextronix.com
